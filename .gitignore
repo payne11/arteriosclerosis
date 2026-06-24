@@ -1,0 +1,11 @@
+.idea/
+.claude/
+.agent/
+.venv/
+__pycache__/
+*.exe
+*.o
+*.obj
+*.bat
+*.clangd
+data/
